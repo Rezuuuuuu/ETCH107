@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ETCH107 – Creativity in the Early Years</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Open+Sans:wght@400;600;700&display=swap');
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Open Sans',Arial,sans-serif;background:#d8d8d0;}
+.page{width:210mm;min-height:297mm;margin:24px auto;background:#F8F8F4;box-shadow:0 6px 32px rgba(0,0,0,.2);page-break-after:always;}
+
+/* HEADER */
+.header{background:#2C5F2D;padding:26px 32px 20px;}
+.header-tag{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#99dd99;margin-bottom:6px;}
+.header h1{font-family:'Lora',serif;font-size:30px;font-weight:700;color:#fff;line-height:1.15;}
+.header h1 span{color:#97BC62;}
+.header-sub{font-size:12.5px;color:#ccddcc;margin-top:7px;}
+
+/* SECTION HEADING */
+.sec{background:#4A7C59;color:#fff;padding:8px 32px;font-family:'Lora',serif;font-size:14px;font-weight:600;letter-spacing:.4px;}
+
+/* BODY */
+.bd{padding:0 28px;}
+
+/* BRAIN */
+.brain-box{background:#fff;border-left:5px solid #2C5F2D;border-radius:0 10px 10px 0;padding:16px 18px;margin:16px 0 0;font-size:12px;line-height:1.7;color:#1A1A1A;}
+.brain-box p+p{margin-top:10px;}
+.did{background:#2C5F2D;color:#fff;border-radius:10px;padding:12px 16px;margin:13px 0 16px;font-size:11.5px;line-height:1.6;}
+.did strong{color:#97BC62;display:block;font-size:13px;margin-bottom:3px;}
+
+/* IMAGE STRIP */
+.img-strip{display:flex;gap:10px;margin:14px 0;}
+.img-strip img{flex:1;height:110px;object-fit:cover;border-radius:8px;border:2px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.12);}
+.img-strip .img-cap{flex:1;text-align:center;}
+.img-strip .img-cap img{width:100%;height:110px;border-radius:8px;}
+.img-strip .cap{font-size:9px;color:#666;margin-top:3px;font-style:italic;}
+
+/* THEORY CARDS */
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0 0;}
+.tc{background:#fff;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,.09);overflow:hidden;}
+.tc-head{background:#2C5F2D;color:#fff;padding:9px 13px 7px;}
+.tc-head .num{font-size:9.5px;letter-spacing:1.5px;text-transform:uppercase;color:#97BC62;}
+.tc-head h3{font-family:'Lora',serif;font-size:13.5px;font-weight:700;margin:2px 0 0;}
+.tc-head .who{font-size:10.5px;color:#ccddcc;margin-top:2px;}
+.tc-body{padding:10px 13px;font-size:11.5px;line-height:1.68;color:#1A1A1A;}
+.tc-img{width:100%;height:70px;object-fit:cover;}
+.tc-cite{font-size:10px;color:#666;font-style:italic;margin-top:7px;}
+
+/* IMPLICATIONS */
+.igrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 0;}
+.ic{background:#fff;border-radius:8px;padding:11px 13px;box-shadow:0 2px 8px rgba(0,0,0,.08);font-size:11.5px;line-height:1.62;color:#1A1A1A;}
+.ic .ico{font-size:19px;display:block;margin-bottom:4px;}
+.ic strong{display:block;font-size:12px;color:#2C5F2D;margin-bottom:2px;}
+
+/* PRESCRIBED READINGS BOX */
+.presc{background:#EEF6EE;border:2px solid #4A7C59;border-radius:10px;padding:13px 16px;margin:14px 0 0;font-size:11.5px;line-height:1.7;color:#1A1A1A;}
+.presc strong{color:#2C5F2D;display:block;font-size:13px;margin-bottom:5px;}
+
+/* PAGE 2 */
+.ref-page{padding:30px 32px;}
+.ref-page h2{font-family:'Lora',serif;font-size:22px;color:#2C5F2D;border-bottom:2px solid #97BC62;padding-bottom:8px;margin-bottom:18px;}
+.ri{background:#fff;border-radius:8px;padding:12px 16px;margin-bottom:11px;font-size:12px;line-height:1.72;color:#1A1A1A;box-shadow:0 2px 6px rgba(0,0,0,.07);}
+.ref-note{background:#2C5F2D;color:#ccffcc;border-radius:8px;padding:11px 16px;font-size:11px;margin-top:18px;line-height:1.6;}
+.footer{text-align:center;font-size:9px;color:#888;margin-top:22px;letter-spacing:1px;}
+@media print{body{background:#fff;}.page{margin:0;box-shadow:none;width:100%;}}
+</style>
+</head>
+<body>
+
+<!-- PAGE 1 -->
+<div class="page">
+  <div class="header">
+    <div class="header-tag">ETCH107 Assessment 1 — Part A: Educational Poster &nbsp;|&nbsp; For Early Childhood Educators</div>
+    <h1>Creativity in the <span>Early Years</span></h1>
+    <div class="header-sub">Understanding the theoretical and developmental foundations of creativity to inspire and support young learners</div>
+  </div>
+
+  <!-- Image strip at top -->
+  <div class="bd" style="margin-top:14px;">
+    <div class="img-strip">
+      <div class="img-cap">
+        <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=280&h=110&fit=crop" alt="Child painting">
+        <div class="cap">Children express creativity through art</div>
+      </div>
+      <div class="img-cap">
+        <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=280&h=110&fit=crop&q=80" alt="Child playing with blocks">
+        <div class="cap">Block play develops spatial & creative thinking</div>
+      </div>
+      <div class="img-cap">
+        <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=280&h=110&fit=crop" alt="Children playing together">
+        <div class="cap">Collaborative play builds social creativity</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Brain Section -->
+  <div class="sec">🧠  Brain Function &amp; Creativity in Young Children</div>
+  <div class="bd">
+    <div class="brain-box">
+      <p>In the early childhood years there is a notable "window" for neurological growth. During this stage the brain starts laying down neural pathways at a rapid pace through synaptic pruning, where connections that are used regularly become more established, while those that go unused lose strength and fade out (Howard &amp; Mayesky, 2022). Creative activity connects directly to this shaping process, and this is visible when observing young children closely. When very young children do open-ended play, make art, explore music, or drift into make-believe storylines, both sides of the brain become active together, cooperating rather than operating as two separate tracks.</p>
+      <p>Then the prefrontal cortex — the area linked with planning, choosing, and self-expression — works alongside the limbic system which is more about emotions, inner feelings, and drive. They work in tandem while children are creating (Gardner, 1983). That dual activation supports children's ability to generate new ideas, handle difficulties, and regulate emotions. In this way it establishes a strong foundation for lifelong learning and general well-being (Csikszentmihalyi, 1996).</p>
+    </div>
+    <div class="did">
+      <strong>📌  Did You Know?</strong>
+      Kids from 0–8 years old end up with twice as many synaptic connections as adults do. Creative experiences help determine which links are retained and strengthened. Without them, some connections fade, while others remain active and useful.
+    </div>
+
+    <!-- Prescribed Readings box -->
+    <div class="presc">
+      <strong>📚  Prescribed Readings for This Unit</strong>
+      <strong>Exploring Creativity: Learning In and Through the Arts | Creativity and Aesthetics</strong>
+      Isbell, R. T., &amp; Yoshizawa, S. A. (2020). <em>Nurturing creativity.</em> NAEYC. (Ch. 1 &amp; 2)<br>
+      Howard, V. F., &amp; Mayesky, M. (2022). <em>Creative activities and curriculum for young children</em> (12th ed.). Cengage. (Ch. 1, 2 &amp; 6)
+    </div>
+  </div>
+
+  <!-- Four Theories -->
+  <div class="sec" style="margin-top:14px;">📚  Four Theoretical Perspectives on Creativity</div>
+  <div class="bd">
+    <div class="tgrid">
+      <div class="tc">
+        <img class="tc-img" src="https://images.unsplash.com/photo-1560807707-8cc77767d783?w=400&h=70&fit=crop" alt="Child process art">
+        <div class="tc-head">
+          <div class="num">Theory 01</div>
+          <h3>Creativity as Process, Not Product</h3>
+          <div class="who">Mary Mayesky</div>
+        </div>
+        <div class="tc-body">
+          Mayesky (2015) says that creativity in early childhood is mostly related to how children explore, not the final outcome — that distinction is the key point. A child smearing paint across paper, stacking blocks up then knocking them down again, or humming some invented melody is basically showing real creative thinking. When educators get behind the whole creative path rather than insisting on tidy polished results, they often help children build confidence, raise curiosity, and keep that inner urge to roam around with ideas — freely, without pressure.
+          <div class="tc-cite">(Mayesky, 2015, p. 4–6; Howard &amp; Mayesky, 2022, Ch. 1)</div>
+        </div>
+      </div>
+      <div class="tc">
+        <img class="tc-img" src="https://images.unsplash.com/photo-1511949860663-92c5c57d48a7?w=400&h=70&fit=crop" alt="Learning environment">
+        <div class="tc-head">
+          <div class="num">Theory 02</div>
+          <h3>Creativity &amp; the Learning Environment</h3>
+          <div class="who">Ken Robinson</div>
+        </div>
+        <div class="tc-body">
+          Robinson (2011) contends that the standard education formats have quietly pushed creativity aside, by putting academic compliance first and not allowing imaginative risk-taking. As a result, children can end up learning how to behave instead of how to explore. In his perspective, kids are born with creative potential, but that potential gets either tended to, or worn down depending on what's around them in their day-to-day life. He also mentions that teachers can shape a "have a go" climate, where missteps are welcomed, and different forms of intelligence are treated as normal — not as some rare trait. And when that setting exists, creativity tends to bloom in all children.
+          <div class="tc-cite">(Robinson, 2011, pp. 48–53; Isbell &amp; Yoshizawa, 2020, Ch. 1)</div>
+        </div>
+      </div>
+      <div class="tc">
+        <img class="tc-img" src="https://images.unsplash.com/photo-1513258496099-48168024aec0?w=400&h=70&fit=crop" alt="Multiple intelligences">
+        <div class="tc-head">
+          <div class="num">Theory 03</div>
+          <h3>Multiple Intelligences &amp; Creative Expression</h3>
+          <div class="who">Howard Gardner</div>
+        </div>
+        <div class="tc-body">
+          Gardner's (1983) theory on multiple intelligences challenges the narrow way we typically measure "intelligence" just via literacy and numeracy. He laid out eight different intelligences — musical, spatial, bodily-kinaesthetic, and interpersonal among them — each offering its own route for creative expression, and that matters. In early childhood, when educators start noticing and then celebrating these varying intelligences, they can set up learning spaces where every child, in time, can locate their creative voice, not just the ones who fit one specific test.
+          <div class="tc-cite">(Gardner, 1983, pp. 73–78; Howard &amp; Mayesky, 2022, Ch. 2)</div>
+        </div>
+      </div>
+      <div class="tc">
+        <img class="tc-img" src="https://images.unsplash.com/photo-1494526585095-c41746248156?w=400&h=70&fit=crop" alt="Child in flow state">
+        <div class="tc-head">
+          <div class="num">Theory 04</div>
+          <h3>Flow Theory &amp; Deep Creative Engagement</h3>
+          <div class="who">Mihaly Csikszentmihalyi</div>
+        </div>
+        <div class="tc-body">
+          Csikszentmihalyi (1996) introduced the concept of flow — total absorption in something that feels meaningful and somewhat challenging but not overwhelming. In this state, creativity begins to emerge naturally. When children enter flow, they often lose track of time, show strong focus, and produce their most original thinking. Educators can support this by offering open-ended materials, longer stretches of uninterrupted play, and environments that give children genuine choice. Also a degree of freedom in how they move around, which matters more than you might expect.
+          <div class="tc-cite">(Csikszentmihalyi, 1996, pp. 110–115; Isbell &amp; Yoshizawa, 2020, Ch. 2)</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Implications -->
+    <div class="sec" style="margin:14px -28px 0;padding-left:28px;">💡  Key Implications for Practice</div>
+    <div class="igrid">
+      <div class="ic"><span class="ico">🎨</span><strong>Offer open-ended art materials daily</strong>Give children natural objects and loose parts to explore freely rather than prescriptive colouring-in sheets (Howard &amp; Mayesky, 2022).</div>
+      <div class="ic"><span class="ico">🌿</span><strong>Create a risk-friendly, "have a go" environment</strong>Robinson (2011) points out that fear of being wrong genuinely shuts down creativity entirely.</div>
+      <div class="ic"><span class="ico">⏳</span><strong>Allow extended, uninterrupted play time</strong>Support the feel of flow (Csikszentmihalyi, 1996) by giving long, uninterrupted time so kids can sink deeper into creative engagement.</div>
+      <div class="ic"><span class="ico">🧩</span><strong>Celebrate diverse forms of intelligence &amp; expression</strong>Notice Gardner's (1983) multiple intelligences — offer music, movement, visual art, storytelling, and building across the day (Isbell &amp; Yoshizawa, 2020).</div>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 2 REFERENCES -->
+<div class="page">
+  <div class="header">
+    <div class="header-tag">ETCH107 Assessment 1 — Part A: Educational Poster</div>
+    <h1>Theoretical &amp; Developmental <span>Foundations of Creativity</span></h1>
+    <div class="header-sub">Reference List — APA 7th Edition</div>
+  </div>
+  <div class="ref-page">
+    <h2>Reference List</h2>
+    <div class="ri">Csikszentmihalyi, M. (1996). <em>Creativity: Flow and the psychology of discovery and invention.</em> HarperCollins.</div>
+    <div class="ri">Gardner, H. (1983). <em>Frames of mind: The theory of multiple intelligences.</em> Basic Books.</div>
+    <div class="ri">Howard, V. F., &amp; Mayesky, M. (2022). <em>Creative activities and curriculum for young children</em> (12th ed.). Cengage.</div>
+    <div class="ri">Isbell, R. T., &amp; Yoshizawa, S. A. (2020). <em>Nurturing creativity.</em> NAEYC.</div>
+    <div class="ri">Mayesky, M. (2015). <em>Creative activities and curriculum for young children</em> (11th ed.). Cengage Learning.</div>
+    <div class="ri">Robinson, K. (2011). <em>Out of our minds: Learning to be creative</em> (2nd ed.). Capstone Publishing.</div>
+    <div class="ref-note">
+      Note: All references are formatted in APA 7th Edition. In-text citations are included within the poster content and align with the full references listed here. The reference list is presented on a separate page as required by the assessment brief. Prescribed readings (Howard &amp; Mayesky, 2022; Isbell &amp; Yoshizawa, 2020) are integrated throughout the poster.
+    </div>
+    <div class="footer">ETCH107 Assessment 1 &nbsp;·&nbsp; Creativity in the Early Years &nbsp;·&nbsp; Ikon Institute of Australia</div>
+  </div>
+</div>
+
+<!-- PAGE 3 – GenAI BIBLIOGRAPHY -->
+<div class="page">
+  <div class="header">
+    <div class="header-tag">ETCH107 Assessment 1 — Part A: Educational Poster</div>
+    <h1>Generative AI <span>Bibliography</span></h1>
+    <div class="header-sub">Transparent disclosure of AI tools used in the preparation of this assessment</div>
+  </div>
+  <div class="ref-page">
+    <h2>GenAI Bibliography</h2>
+    <div class="ri">Anthropic. (2026). <em>Claude</em> (claude-sonnet-4-6) [Large language model]. Anthropic. <a href="https://www.anthropic.com" style="color:#2C5F2D;">https://www.anthropic.com</a></div>
+    <div class="ref-note" style="background:#4A7C59;">
+      <strong style="color:#ffffff;display:block;margin-bottom:6px;">How AI was used in this assessment</strong>
+      Generative AI (Claude, Anthropic, 2026) was used to assist with the structural layout and visual design of this poster, and to support the drafting and editing of written content. All theoretical content, in-text citations, and references were verified against the prescribed readings and source materials by the student. The final ideas, judgements, and connections to early childhood practice are the student's own.
+    </div>
+    <div class="footer" style="margin-top:30px;">ETCH107 Assessment 1 &nbsp;·&nbsp; Creativity in the Early Years &nbsp;·&nbsp; Ikon Institute of Australia</div>
+  </div>
+</div>
+
+</body>
+</html>
